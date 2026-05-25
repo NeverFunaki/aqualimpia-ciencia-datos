@@ -1,0 +1,4 @@
+planta,n,media,mediana,desv_std,cv_%,p25,p75,min,max,shapiro_p,es_normal
+Planta Centro,75,35.9,35.5,13.15,36.64,26.25,46.2,11.4,70.2,0.3042,Sí
+Planta Norte,71,36.56,34.2,13.88,37.97,25.65,45.05,11.1,79.0,0.0039,No
+Planta Sur,54,36.06,34.65,12.79,35.48,26.12,46.1,10.2,60.0,0.4755,Sí

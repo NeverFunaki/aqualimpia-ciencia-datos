@@ -1,0 +1,7 @@
+columna,media,std,skewness,kurtosis,rango
+caudal_entrada_m3_d,5059.285,1410.971,-0.04,-0.073,7705.0
+DBO_entrada_mg_L,280.145,75.566,-0.059,-0.403,391.0
+DBO_salida_mg_L,36.178,13.259,0.462,-0.015,68.8
+eficiencia_remocion_DBO,87.093,3.099,-0.017,-0.942,12.74
+energia_aeracion_kWh,1256.394,420.146,0.363,-0.063,2154.3
+lodos_generados_kg_d,428.796,144.744,0.419,0.701,858.0
